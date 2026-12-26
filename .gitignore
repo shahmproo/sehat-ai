@@ -1,0 +1,6 @@
+__pycache__/
+*.pt
+data/corpus.txt
+data/knowledge.json
+data/vocab.json
+.env
